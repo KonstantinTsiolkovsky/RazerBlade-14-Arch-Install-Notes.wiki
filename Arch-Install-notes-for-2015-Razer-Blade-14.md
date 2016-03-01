@@ -1,0 +1,1 @@
+These are my brain dumping(s) for a decent install of Arch Linux w/ GNOME fallback.
